@@ -6,31 +6,31 @@ const posts = [
     {
         titolo: 'Primo post del blog',
         contenuto: 'contenuto primo blog',
-        immagine: '',
+        immagine: '/images/post1.svg',
         tags: ['primo', 'blog']
     },
     {
         titolo: 'Secondo post del blog',
         contenuto: 'contenuto secondo blog',
-        immagine: '',
+        immagine: '/images/post2.svg',
         tags: ['secondo', 'blog']
     },
     {
         titolo: 'Terzo post del blog',
         contenuto: 'contenuto terzo blog',
-        immagine: '',
+        immagine: '/images/post3.svg',
         tags: ['terzo', 'blog']
     },
     {
         titolo: 'Quarto post del blog',
         contenuto: 'contenuto quarto blog',
-        immagine: '',
+        immagine: '/images/post4.svg',
         tags: ['quarto', 'blog']
     },
     {
         titolo: 'Quinto post del blog',
         contenuto: 'contenuto quinto blog',
-        immagine: '',
+        immagine: '/images/post5.svg',
         tags: ['quinto', 'blog']
     }
 ];
